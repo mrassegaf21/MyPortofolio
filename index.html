@@ -1,0 +1,2845 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M. Radit Assegaf | Personal Profile</title>
+
+    <meta
+        name="description"
+        content="Personal profile M. Radit Assegaf, mahasiswa Teknik Informatika UIN Sunan Gunung Djati Bandung."
+    >
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="M. Radit Assegaf | Personal Profile">
+    <meta
+        property="og:description"
+        content="Personal profile M. Radit Assegaf, mahasiswa Teknik Informatika yang tertarik pada teknologi, AI, pengembangan aplikasi, dan dunia digital."
+    >
+    <meta property="og:image" content="assets/profile.jpg">
+    <meta property="og:type" content="website">
+
+
+    <style>
+
+        /* ========================================
+           GLOBAL
+        ======================================== */
+
+        :root {
+            --bg: #170b0e;
+            --bg-secondary: #211014;
+
+            --card: rgba(255, 255, 255, 0.055);
+            --card-hover: rgba(255, 255, 255, 0.085);
+
+            --line: rgba(255, 255, 255, 0.12);
+
+            --text: #fbf6f6;
+            --muted: #c5b3b6;
+
+            --maroon: #8f3044;
+            --maroon-light: #bd6475;
+            --maroon-soft: rgba(143, 48, 68, 0.16);
+
+            --shadow:
+                0 25px 70px rgba(0, 0, 0, 0.35);
+        }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            font-family:
+                Inter,
+                ui-sans-serif,
+                system-ui,
+                -apple-system,
+                BlinkMacSystemFont,
+                "Segoe UI",
+                sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at 85% 10%,
+                    rgba(143, 48, 68, 0.22),
+                    transparent 28%
+                ),
+
+                radial-gradient(
+                    circle at 10% 40%,
+                    rgba(104, 27, 45, 0.18),
+                    transparent 28%
+                ),
+
+                var(--bg);
+
+            color: var(--text);
+
+            line-height: 1.7;
+
+            overflow-x: hidden;
+        }
+
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+
+        .container {
+            width: min(1120px, 90%);
+            margin: auto;
+        }
+
+
+        /* ========================================
+           HEADER & NAVIGATION
+        ======================================== */
+
+        header {
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+
+            z-index: 999;
+
+            background:
+                rgba(23, 11, 14, 0.76);
+
+            backdrop-filter: blur(18px);
+
+            border-bottom:
+                1px solid rgba(255, 255, 255, 0.07);
+        }
+
+
+        nav {
+            min-height: 72px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+        }
+
+
+        .logo {
+            font-size: 1.2rem;
+
+            font-weight: 800;
+
+            letter-spacing: -0.04em;
+        }
+
+
+        .logo span {
+            color: var(--maroon-light);
+        }
+
+
+        .nav-links {
+            display: flex;
+
+            gap: 24px;
+
+            list-style: none;
+        }
+
+
+        .nav-links a {
+            color: var(--muted);
+
+            font-size: 0.88rem;
+
+            transition: 0.25s ease;
+        }
+
+
+        .nav-links a:hover,
+        .nav-links a:focus-visible {
+            color: white;
+        }
+
+
+        /* ========================================
+           HERO
+        ======================================== */
+
+        .hero {
+            min-height: 100vh;
+
+            display: grid;
+
+            place-items: center;
+
+            padding:
+                120px 0 80px;
+        }
+
+
+        .hero-grid {
+            display: grid;
+
+            grid-template-columns:
+                1.05fr 0.95fr;
+
+            align-items: center;
+
+            gap: 70px;
+        }
+
+
+        .eyebrow {
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 10px;
+
+            color: var(--maroon-light);
+
+            font-size: 0.78rem;
+
+            font-weight: 800;
+
+            letter-spacing: 0.14em;
+
+            text-transform: uppercase;
+
+            margin-bottom: 18px;
+        }
+
+
+        .dot {
+            width: 8px;
+            height: 8px;
+
+            border-radius: 50%;
+
+            background: var(--maroon-light);
+
+            box-shadow:
+                0 0 18px rgba(189, 100, 117, 0.7);
+
+            animation: pulse 1.8s infinite;
+        }
+
+
+        @keyframes pulse {
+
+            50% {
+                transform: scale(1.45);
+
+                opacity: 0.5;
+            }
+
+        }
+
+
+        h1 {
+            font-size:
+                clamp(3.4rem, 7vw, 6.4rem);
+
+            line-height: 0.93;
+
+            letter-spacing: -0.07em;
+
+            margin-bottom: 25px;
+        }
+
+
+        h1 span {
+            color: transparent;
+
+            background:
+                linear-gradient(
+                    100deg,
+                    #bd6475,
+                    #f5d9dd,
+                    #8f3044
+                );
+
+            -webkit-background-clip: text;
+
+            background-clip: text;
+
+            background-size: 200% auto;
+
+            animation:
+                gradientMove 5s linear infinite;
+        }
+
+
+        @keyframes gradientMove {
+
+            to {
+                background-position:
+                    200% center;
+            }
+
+        }
+
+
+        .hero-text {
+            color: var(--muted);
+
+            max-width: 580px;
+
+            font-size: 1.05rem;
+
+            margin-bottom: 30px;
+        }
+
+
+        .buttons {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 12px;
+        }
+
+
+        .btn {
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding:
+                12px 20px;
+
+            border-radius: 12px;
+
+            border:
+                1px solid var(--line);
+
+            transition:
+                0.25s ease;
+        }
+
+
+        .btn:hover {
+            transform:
+                translateY(-3px);
+
+            border-color:
+                rgba(189, 100, 117, 0.5);
+        }
+
+
+        .btn-primary {
+            background: #fbf6f6;
+
+            color: #1b0b0e;
+
+            font-weight: 750;
+        }
+
+
+        .btn-secondary {
+            background:
+                rgba(255, 255, 255, 0.045);
+        }
+
+
+        /* ========================================
+           PROFILE PHOTO
+        ======================================== */
+
+        .photo-wrap {
+            position: relative;
+
+            width:
+                min(390px, 80vw);
+
+            justify-self: center;
+        }
+
+
+        .photo-wrap::before {
+            content: "";
+
+            position: absolute;
+
+            inset: -16px;
+
+            border:
+                1px solid
+                rgba(189, 100, 117, 0.3);
+
+            border-radius: 32px;
+
+            transform:
+                rotate(5deg);
+        }
+
+
+        .photo-wrap::after {
+            content: "";
+
+            position: absolute;
+
+            width: 140px;
+            height: 140px;
+
+            right: -40px;
+            bottom: -40px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(143, 48, 68, 0.25);
+
+            filter: blur(28px);
+
+            z-index: -1;
+        }
+
+
+        .profile-photo {
+            display: block;
+
+            width: 100%;
+
+            aspect-ratio: 4 / 5;
+
+            object-fit: cover;
+
+            object-position: center;
+
+            border-radius: 26px;
+
+            box-shadow:
+                var(--shadow);
+
+            transform:
+                rotate(-2deg);
+
+            transition:
+                0.45s ease;
+        }
+
+
+        .photo-wrap:hover
+        .profile-photo {
+
+            transform:
+                rotate(0deg)
+                scale(1.025);
+        }
+
+
+        /* ========================================
+           SECTIONS
+        ======================================== */
+
+        section {
+            padding:
+                105px 0;
+
+            scroll-margin-top: 70px;
+        }
+
+
+        .section-label {
+            color: var(--maroon-light);
+
+            font-size: 0.75rem;
+
+            font-weight: 800;
+
+            letter-spacing: 0.15em;
+
+            text-transform: uppercase;
+
+            margin-bottom: 10px;
+        }
+
+
+        h2 {
+            font-size:
+                clamp(2rem, 4vw, 3.3rem);
+
+            line-height: 1.05;
+
+            letter-spacing: -0.05em;
+
+            margin-bottom: 18px;
+        }
+
+
+        h3 {
+            font-size: 1.08rem;
+
+            margin-bottom: 8px;
+        }
+
+
+        .section-intro {
+            color: var(--muted);
+
+            max-width: 700px;
+
+            margin-bottom: 35px;
+        }
+
+
+        /* ========================================
+           CARDS
+        ======================================== */
+
+        .card {
+            background: var(--card);
+
+            border:
+                1px solid var(--line);
+
+            border-radius: 22px;
+
+            padding: 28px;
+
+            box-shadow:
+                0 15px 50px
+                rgba(0, 0, 0, 0.12);
+
+            transition:
+                0.3s ease;
+        }
+
+
+        .card:hover {
+            transform:
+                translateY(-6px);
+
+            background:
+                var(--card-hover);
+
+            border-color:
+                rgba(189, 100, 117, 0.3);
+        }
+
+
+        /* ========================================
+           ABOUT
+        ======================================== */
+
+        .about-grid {
+            display: grid;
+
+            grid-template-columns:
+                1.2fr 0.8fr;
+
+            gap: 22px;
+        }
+
+
+        .bio {
+            color: var(--muted);
+        }
+
+
+        .facts {
+            display: grid;
+
+            gap: 15px;
+        }
+
+
+        .fact {
+            padding-bottom: 14px;
+
+            border-bottom:
+                1px solid var(--line);
+        }
+
+
+        .fact:last-child {
+            border-bottom: 0;
+
+            padding-bottom: 0;
+        }
+
+
+        .fact small {
+            display: block;
+
+            color: #8f7c80;
+
+            font-size: 0.7rem;
+
+            text-transform: uppercase;
+
+            letter-spacing: 0.1em;
+        }
+
+
+        .fact strong {
+            font-size: 0.95rem;
+        }
+
+
+        /* ========================================
+           PERSONAL DATA
+        ======================================== */
+
+        .personal-data {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 14px;
+
+            margin-top: 20px;
+        }
+
+
+        .personal-item {
+            padding: 18px;
+
+            border:
+                1px solid var(--line);
+
+            border-radius: 15px;
+
+            background:
+                rgba(255,255,255,0.035);
+        }
+
+
+        .personal-item small {
+            display: block;
+
+            color: #8f7c80;
+
+            font-size: 0.7rem;
+
+            text-transform: uppercase;
+
+            letter-spacing: 0.1em;
+
+            margin-bottom: 4px;
+        }
+
+
+        .personal-item span {
+            font-size: 0.9rem;
+        }
+
+
+        /* ========================================
+           SKILLS
+        ======================================== */
+
+        .details-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 20px;
+        }
+
+
+        .info-card {
+            background: var(--card);
+
+            border:
+                1px solid var(--line);
+
+            border-radius: 22px;
+
+            padding: 28px;
+
+            transition:
+                0.3s ease;
+        }
+
+
+        .info-card:hover {
+            transform:
+                translateY(-6px);
+
+            border-color:
+                rgba(189, 100, 117, 0.4);
+        }
+
+
+        .info-list {
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 9px;
+
+            list-style: none;
+        }
+
+
+        .info-list li {
+            padding:
+                8px 13px;
+
+            border-radius: 10px;
+
+            background:
+                var(--maroon-soft);
+
+            border:
+                1px solid
+                rgba(189, 100, 117, 0.22);
+
+            color:
+                #e5c4c9;
+
+            font-size:
+                0.83rem;
+        }
+
+
+        /* ========================================
+           TIMELINE
+        ======================================== */
+
+        .timeline {
+            position: relative;
+
+            max-width: 850px;
+
+            margin-top: 35px;
+
+            padding-left: 28px;
+
+            border-left:
+                1px solid
+                rgba(189, 100, 117, 0.35);
+        }
+
+
+        .timeline-item {
+            position: relative;
+
+            padding:
+                0 0 40px 25px;
+        }
+
+
+        .timeline-item:last-child {
+            padding-bottom: 0;
+        }
+
+
+        .timeline-item::before {
+            content: "";
+
+            position: absolute;
+
+            left: -34px;
+
+            top: 6px;
+
+            width: 11px;
+            height: 11px;
+
+            border-radius: 50%;
+
+            background:
+                var(--maroon-light);
+
+            box-shadow:
+                0 0 18px
+                rgba(189, 100, 117, 0.6);
+        }
+
+
+        .timeline-year {
+            color:
+                var(--maroon-light);
+
+            font-size:
+                0.75rem;
+
+            font-weight:
+                800;
+
+            letter-spacing:
+                0.1em;
+
+            text-transform:
+                uppercase;
+
+            margin-bottom:
+                5px;
+        }
+
+
+        .timeline-item p {
+            color:
+                var(--muted);
+        }
+
+
+        /* ========================================
+           EDUCATION
+        ======================================== */
+
+        .education-grid {
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 20px;
+        }
+
+
+        .education-card {
+            background: var(--card);
+
+            border:
+                1px solid var(--line);
+
+            border-radius: 22px;
+
+            padding: 28px;
+
+            transition: 0.3s ease;
+        }
+
+
+        .education-card:hover {
+            transform:
+                translateY(-5px);
+
+            border-color:
+                rgba(189, 100, 117, 0.35);
+        }
+
+
+        .education-card p {
+            color:
+                var(--muted);
+        }
+
+
+        .highlight {
+            color:
+                var(--maroon-light);
+
+            font-weight:
+                750;
+        }
+
+
+        /* ========================================
+           ACTIVITIES
+        ======================================== */
+
+        .activity-grid {
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 20px;
+        }
+
+
+        /* ========================================
+           AWARDS
+        ======================================== */
+
+        .awards-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 18px;
+        }
+
+
+        .award-card {
+            background:
+                var(--card);
+
+            border:
+                1px solid var(--line);
+
+            border-radius:
+                20px;
+
+            padding:
+                25px;
+
+            transition:
+                0.3s ease;
+        }
+
+
+        .award-card:hover {
+            transform:
+                translateY(-5px);
+
+            border-color:
+                rgba(189, 100, 117, 0.4);
+        }
+
+
+        .award-number {
+            color:
+                var(--maroon-light);
+
+            font-size:
+                0.72rem;
+
+            font-weight:
+                800;
+
+            letter-spacing:
+                0.1em;
+
+            margin-bottom:
+                10px;
+        }
+
+
+        .award-card p {
+            color:
+                var(--muted);
+
+            font-size:
+                0.9rem;
+        }
+
+
+        /* ========================================
+           TABLE
+        ======================================== */
+
+        .table-card {
+            overflow-x:
+                auto;
+
+            padding:
+                0;
+        }
+
+
+        table {
+            width:
+                100%;
+
+            min-width:
+                700px;
+
+            border-collapse:
+                collapse;
+        }
+
+
+        caption {
+            text-align:
+                left;
+
+            padding:
+                25px 26px 16px;
+
+            font-size:
+                1.05rem;
+
+            font-weight:
+                750;
+        }
+
+
+        th,
+        td {
+            padding:
+                16px 22px;
+
+            text-align:
+                left;
+
+            border-top:
+                1px solid var(--line);
+        }
+
+
+        th {
+            color:
+                var(--maroon-light);
+
+            font-size:
+                0.72rem;
+
+            text-transform:
+                uppercase;
+
+            letter-spacing:
+                0.08em;
+        }
+
+
+        td {
+            color:
+                var(--muted);
+
+            font-size:
+                0.9rem;
+        }
+
+
+        tbody tr {
+            transition:
+                0.2s ease;
+        }
+
+
+        tbody tr:hover {
+            background:
+                rgba(143, 48, 68, 0.08);
+        }
+
+
+        .total-sks {
+            margin-top:
+                18px;
+
+            color:
+                var(--muted);
+        }
+
+
+        .total-sks strong {
+            color:
+                var(--text);
+        }
+
+
+        /* ========================================
+           FEATURED PROJECTS
+        ======================================== */
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .project-card {
+            background: var(--card);
+            border: 1px solid var(--line);
+            border-radius: 22px;
+            padding: 30px;
+            transition: 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            background: var(--card-hover);
+            border-color: rgba(189, 100, 117, 0.4);
+        }
+
+        .project-kicker {
+            color: var(--maroon-light);
+            font-size: 0.72rem;
+            font-weight: 800;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .project-card p {
+            color: var(--muted);
+            max-width: 760px;
+        }
+
+        .project-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 9px;
+            margin: 20px 0 24px;
+        }
+
+        .project-tag {
+            padding: 6px 11px;
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            color: var(--muted);
+            font-size: 0.76rem;
+            background: rgba(255, 255, 255, 0.035);
+        }
+
+        .project-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .project-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 16px;
+            border-radius: 12px;
+            border: 1px solid var(--line);
+            background: rgba(255, 255, 255, 0.045);
+            color: var(--text);
+            font-size: 0.88rem;
+            font-weight: 700;
+            transition: 0.25s ease;
+        }
+
+        .project-link:hover {
+            border-color: var(--maroon-light);
+            background: var(--maroon-soft);
+            transform: translateY(-2px);
+        }
+
+        .project-link.primary {
+            background: var(--maroon);
+            border-color: var(--maroon);
+        }
+
+        .project-link.primary:hover {
+            background: var(--maroon-light);
+            border-color: var(--maroon-light);
+        }
+
+
+        /* ========================================
+           CONTACT
+        ======================================== */
+
+        .contact {
+            text-align:
+                center;
+
+            padding-bottom:
+                125px;
+        }
+
+
+        .contact .section-intro {
+            margin-inline:
+                auto;
+        }
+
+
+        .socials {
+            display:
+                flex;
+
+            justify-content:
+                center;
+
+            flex-wrap:
+                wrap;
+
+            gap:
+                12px;
+        }
+
+
+        .social {
+            border:
+                1px solid var(--line);
+
+            background:
+                rgba(255,255,255,0.04);
+
+            padding:
+                11px 18px;
+
+            border-radius:
+                12px;
+
+            color:
+                var(--muted);
+
+            transition:
+                0.25s ease;
+        }
+
+
+        .social:hover {
+            color:
+                white;
+
+            transform:
+                translateY(-3px);
+
+            border-color:
+                rgba(189,100,117,0.45);
+        }
+
+
+        /* ========================================
+           FOOTER
+        ======================================== */
+
+        footer {
+            border-top:
+                1px solid var(--line);
+
+            padding:
+                25px 0;
+
+            text-align:
+                center;
+
+            color:
+                #827175;
+
+            font-size:
+                0.82rem;
+        }
+
+
+        /* ========================================
+           SCROLL ANIMATION
+        ======================================== */
+
+        .reveal {
+            opacity:
+                0;
+
+            transform:
+                translateY(25px);
+
+            transition:
+                opacity 0.75s ease,
+                transform 0.75s ease;
+        }
+
+
+        .reveal.show {
+            opacity:
+                1;
+
+            transform:
+                translateY(0);
+        }
+
+
+        /* ========================================
+           RESPONSIVE
+        ======================================== */
+
+        @media (max-width: 850px) {
+
+            .hero-grid,
+            .about-grid,
+            .details-grid,
+            .education-grid,
+            .activity-grid,
+            .awards-grid {
+
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .hero {
+                padding-top:
+                    120px;
+            }
+
+
+            .photo-wrap {
+                width:
+                    min(350px, 82vw);
+            }
+
+
+            section {
+                padding:
+                    80px 0;
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .nav-links {
+                gap:
+                    10px;
+            }
+
+
+            .nav-links a {
+                font-size:
+                    0.74rem;
+            }
+
+
+            .nav-links li:nth-child(3),
+            .nav-links li:nth-child(4) {
+                display:
+                    none;
+            }
+
+
+            h1 {
+                font-size:
+                    3.5rem;
+            }
+
+
+            .buttons {
+                flex-direction:
+                    column;
+            }
+
+
+            .btn {
+                width:
+                    100%;
+            }
+
+
+            .personal-data {
+                grid-template-columns:
+                    1fr;
+            }
+
+        }
+
+
+        /* ========================================
+           ACCESSIBILITY
+        ======================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            *,
+            *::before,
+            *::after {
+
+                scroll-behavior:
+                    auto !important;
+
+                animation:
+                    none !important;
+
+                transition:
+                    none !important;
+            }
+
+
+            .reveal {
+                opacity:
+                    1;
+
+                transform:
+                    none;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ========================================
+         HEADER
+    ======================================== -->
+
+    <header>
+
+        <nav
+            class="container"
+            aria-label="Navigasi utama"
+        >
+
+            <a
+                class="logo"
+                href="#home"
+                aria-label="Kembali ke halaman utama"
+            >
+                radit<span>.</span>
+            </a>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#skills">
+                        Skills
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#experience">
+                        Experience
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#courses">
+                        Courses
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#projects">
+                        Projects
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ========================================
+         MAIN
+    ======================================== -->
+
+    <main>
+
+
+        <!-- ====================================
+             HERO
+        ==================================== -->
+
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <div class="container hero-grid">
+
+
+                <div class="reveal">
+
+                    <p class="eyebrow">
+
+                        <span
+                            class="dot"
+                            aria-hidden="true"
+                        ></span>
+
+                        Personal Profile
+
+                    </p>
+
+
+                    <h1>
+
+                        Hi, I'm
+
+                        <br>
+
+                        <span>
+                            Radit Assegaf
+                        </span>
+
+                    </h1>
+
+
+                    <p class="hero-text">
+
+                        Mahasiswa Teknik Informatika yang sedang
+                        menikmati proses belajar, mencoba hal-hal baru,
+                        dan mengembangkan ide menjadi sesuatu yang nyata.
+
+                    </p>
+
+
+                    <div class="buttons">
+
+                        <a
+                            class="btn btn-primary"
+                            href="#about"
+                        >
+                            Kenal lebih dekat →
+                        </a>
+
+
+                        <a
+                            class="btn btn-secondary"
+                            href="#courses"
+                        >
+                            Lihat mata kuliah
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="photo-wrap reveal">
+
+                    <img
+                        class="profile-photo"
+                        src="assets/profile.jpg"
+                        alt="Foto profil M. Radit Assegaf sedang berdiri di area taman"
+                    >
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             ABOUT
+        ==================================== -->
+
+        <section id="about">
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    01 — About me
+                </p>
+
+
+                <h2 class="reveal">
+                    A little about me.
+                </h2>
+
+
+                <p class="section-intro reveal">
+
+                    Bukan cuma tentang kuliah dan tugas.
+                    Saya juga suka mengeksplorasi dunia digital,
+                    organisasi, komunikasi, dan berbagai hal kreatif.
+
+                </p>
+
+
+
+                <div class="about-grid">
+
+
+                    <article class="card reveal">
+
+                        <h3>
+                            Profil Singkat
+                        </h3>
+
+
+                        <p class="bio">
+
+                            Saya <strong>M. Radit Assegaf</strong>,
+                            mahasiswa semester 5 Program Studi
+                            Teknik Informatika di Universitas Islam
+                            Negeri Sunan Gunung Djati Bandung.
+
+                            <br><br>
+
+                            Saat ini saya sedang memperdalam kemampuan
+                            di bidang teknologi sekaligus aktif dalam
+                            berbagai kegiatan kampus dan organisasi.
+
+                            <br><br>
+
+                            Saya tertarik pada pengembangan aplikasi,
+                            artificial intelligence, database,
+                            desain digital, fotografi, serta bagaimana
+                            teknologi dapat dibuat lebih mudah digunakan
+                            dan menarik.
+
+                        </p>
+
+                    </article>
+
+
+
+                    <aside class="card facts reveal">
+
+
+                        <div class="fact">
+
+                            <small>
+                                Nama
+                            </small>
+
+                            <strong>
+                                M. Radit Assegaf
+                            </strong>
+
+                        </div>
+
+
+                        <div class="fact">
+
+                            <small>
+                                Program Studi
+                            </small>
+
+                            <strong>
+                                Teknik Informatika
+                            </strong>
+
+                        </div>
+
+
+                        <div class="fact">
+
+                            <small>
+                                Semester
+                            </small>
+
+                            <strong>
+                                5
+                            </strong>
+
+                        </div>
+
+
+                        <div class="fact">
+
+                            <small>
+                                Kampus
+                            </small>
+
+                            <strong>
+                                UIN Sunan Gunung Djati Bandung
+                            </strong>
+
+                        </div>
+
+
+                    </aside>
+
+
+                </div>
+
+
+
+                <div class="personal-data reveal">
+
+
+                    <div class="personal-item">
+
+                        <small>
+                            Domisili
+                        </small>
+
+                        <span>
+                            Kabupaten Bekasi
+                        </span>
+
+                    </div>
+
+
+                    <div class="personal-item">
+
+                        <small>
+                            Tempat, Tanggal Lahir
+                        </small>
+
+                        <span>
+                            Bekasi, 21 May 2006
+                        </span>
+
+                    </div>
+
+
+                    <div class="personal-item">
+
+                        <small>
+                            Status
+                        </small>
+
+                        <span>
+                            Mahasiswa
+                        </span>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             SKILLS
+        ==================================== -->
+
+        <section id="skills">
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    02 — Skills
+                </p>
+
+
+                <h2 class="reveal">
+                    Things I can work with.
+                </h2>
+
+
+                <p class="section-intro reveal">
+
+                    Beberapa kemampuan yang saya kembangkan
+                    melalui perkuliahan, organisasi, dan berbagai
+                    pengalaman yang saya jalani.
+
+                </p>
+
+
+
+                <div class="details-grid">
+
+
+                    <article class="info-card reveal">
+
+                        <h3>
+                            Keterampilan Teknis
+                        </h3>
+
+
+                        <ul class="info-list">
+
+                            <li>
+                                Database Design
+                            </li>
+
+                            <li>
+                                ERD & DFD Modeling
+                            </li>
+
+                            <li>
+                                SQL
+                            </li>
+
+                            <li>
+                                C++
+                            </li>
+
+                            <li>
+                                Java
+                            </li>
+
+                            <li>
+                                Object-Oriented Programming
+                            </li>
+
+                            <li>
+                                Data Structure & Algorithm
+                            </li>
+
+                            <li>
+                                Analysis
+                            </li>
+
+                            <li>
+                                Computer Architecture
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+
+                    <article class="info-card reveal">
+
+                        <h3>
+                            Keterampilan Non-Teknis
+                        </h3>
+
+
+                        <ul class="info-list">
+
+                            <li>
+                                Analytical Thinking
+                            </li>
+
+                            <li>
+                                Problem Solving
+                            </li>
+
+                            <li>
+                                Academic Presentation
+                            </li>
+
+                            <li>
+                                Communication
+                            </li>
+
+                            <li>
+                                Entrepreneurship
+                            </li>
+
+                            <li>
+                                Project Management
+                            </li>
+
+                            <li>
+                                Public Speaking
+                            </li>
+
+                            <li>
+                                Master of Ceremonies
+                            </li>
+
+                            <li>
+                                Event Hosting
+                            </li>
+
+                        </ul>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             EXPERIENCE
+        ==================================== -->
+
+        <section id="experience">
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    03 — Experience
+                </p>
+
+
+                <h2 class="reveal">
+                    Experience that shaped me.
+                </h2>
+
+
+                <p class="section-intro reveal">
+
+                    Pengalaman yang memberikan kesempatan untuk belajar,
+                    bekerja dengan orang lain, dan memahami bagaimana
+                    teknologi digunakan dalam lingkungan kerja nyata.
+
+                </p>
+
+
+
+                <div class="timeline">
+
+
+                    <article class="timeline-item reveal">
+
+                        <p class="timeline-year">
+                            2026 — 2026
+                        </p>
+
+
+                        <h3>
+                            Internship — Badan Pendapatan Daerah
+                        </h3>
+
+
+                        <p>
+
+                            Melakukan digitalisasi dan pengarsipan
+                            data wajib pajak PBB, mengoperasikan sistem
+                            pendaftaran di loket pelayanan, serta
+                            menyusun rekapitulasi data aktivitas
+                            operasional berbasis IT di Bapenda
+                            Kabupaten Bekasi.
+
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="timeline-item reveal">
+
+                        <p class="timeline-year">
+                            2025 — 2026
+                        </p>
+
+
+                        <h3>
+                            PAO — DEMA FST
+                        </h3>
+
+
+                        <p>
+
+                            Terlibat dalam kegiatan organisasi dan
+                            pengembangan kaderisasi di lingkungan
+                            DEMA Fakultas Sains dan Teknologi.
+
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="timeline-item reveal">
+
+                        <p class="timeline-year">
+                            2023 — 2024
+                        </p>
+
+
+                        <h3>
+                            Ketua — KIR SMAN 1 Sukatani
+                        </h3>
+
+
+                        <p>
+
+                            Memiliki pengalaman dalam organisasi dan
+                            kepemimpinan melalui kegiatan Kelompok
+                            Ilmiah Remaja.
+
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             EDUCATION
+        ==================================== -->
+
+        <section id="education">
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    04 — Education
+                </p>
+
+
+                <h2 class="reveal">
+                    Currently learning.
+                </h2>
+
+
+                <div class="education-grid">
+
+
+                    <article class="education-card reveal">
+
+                        <p class="timeline-year">
+                            Current
+                        </p>
+
+
+                        <h3>
+                            S1 Teknik Informatika
+                        </h3>
+
+
+                        <p>
+                            Universitas Islam Negeri
+                            Sunan Gunung Djati Bandung
+                        </p>
+
+
+                        <br>
+
+
+                        <p>
+
+                            <span class="highlight">
+                                Semester 5
+                            </span>
+
+                            <br>
+
+                            IPK 3.89
+
+                            <br>
+
+                            Status: Mahasiswa
+
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="education-card reveal">
+
+                        <h3>
+                            What I'm exploring
+                        </h3>
+
+
+                        <p>
+
+                            Teknologi informasi, pengembangan aplikasi,
+                            database, artificial intelligence, serta
+                            bagaimana teknologi dapat digunakan untuk
+                            menyelesaikan permasalahan nyata.
+
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             ACTIVITIES
+        ==================================== -->
+
+        <section id="activities">
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    05 — Activities
+                </p>
+
+
+                <h2 class="reveal">
+                    Beyond the classroom.
+                </h2>
+
+
+
+                <div class="activity-grid">
+
+
+                    <article class="info-card reveal">
+
+                        <h3>
+                            Pelatihan
+                        </h3>
+
+
+                        <div
+                            class="timeline"
+                            style="margin-top: 20px;"
+                        >
+
+                            <div class="timeline-item">
+
+                                <p class="timeline-year">
+                                    2026
+                                </p>
+
+
+                                <h3>
+
+                                    Workshop AI Driven Digital
+                                    Innovation with Web3 & Blockchain
+
+                                </h3>
+
+
+                                <p>
+
+                                    HIMATIF UIN Sunan Gunung
+                                    Djati Bandung
+
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <article class="info-card reveal">
+
+                        <h3>
+                            Organisasi
+                        </h3>
+
+
+                        <div
+                            class="timeline"
+                            style="margin-top: 20px;"
+                        >
+
+
+                            <div class="timeline-item">
+
+                                <p class="timeline-year">
+                                    2025 — 2026
+                                </p>
+
+
+                                <h3>
+                                    PAO
+                                </h3>
+
+
+                                <p>
+                                    DEMA FST Periode 2025/2026
+                                </p>
+
+                            </div>
+
+
+
+                            <div class="timeline-item">
+
+                                <p class="timeline-year">
+                                    2025 — 2026
+                                </p>
+
+
+                                <h3>
+                                    Jajaka Teknik Informatika
+                                </h3>
+
+
+                                <p>
+
+                                    Jurusan Teknik Informatika,
+                                    UIN Sunan Gunung Djati Bandung
+
+                                </p>
+
+                            </div>
+
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             ACHIEVEMENTS
+        ==================================== -->
+
+        <section id="awards">
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    06 — Achievements
+                </p>
+
+
+                <h2 class="reveal">
+                    A few things I'm proud of.
+                </h2>
+
+
+                <p class="section-intro reveal">
+
+                    Beberapa pencapaian yang menjadi bagian
+                    dari perjalanan akademik dan pengembangan
+                    diri saya.
+
+                </p>
+
+
+
+                <div class="awards-grid">
+
+
+                    <article class="award-card reveal">
+
+                        <p class="award-number">
+                            01 / 05
+                        </p>
+
+
+                        <h3>
+                            Duta Hukum & HAM Jawa Barat
+                        </h3>
+
+
+                        <p>
+
+                            Dinas Pendidikan Provinsi
+                            Jawa Barat — 2023
+
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="award-card reveal">
+
+                        <p class="award-number">
+                            02 / 05
+                        </p>
+
+
+                        <h3>
+                            Juara 4 Kelompok Inovasi
+                            Karya Tulis Ilmiah
+                        </h3>
+
+
+                        <p>
+
+                            Badan Penelitian dan Pengembangan
+                            Daerah (Balitbangda) Kabupaten Bekasi
+                            — 2023
+
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="award-card reveal">
+
+                        <p class="award-number">
+                            03 / 05
+                        </p>
+
+
+                        <h3>
+                            Medali Emas KESAN
+                        </h3>
+
+
+                        <p>
+
+                            Kejuaraan Sains Siswa Nasional
+                            (KESAN) Bidang Biologi
+                            — Puskanas.id, 2022
+
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="award-card reveal">
+
+                        <p class="award-number">
+                            04 / 05
+                        </p>
+
+
+                        <h3>
+                            Medali Emas OPSI
+                        </h3>
+
+
+                        <p>
+
+                            Olimpiade Pelajar Sains Indonesia
+                            (OPSI) Bahasa Indonesia
+                            — YAPRESINDO, 2023
+
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="award-card reveal">
+
+                        <p class="award-number">
+                            05 / 05
+                        </p>
+
+
+                        <h3>
+                            Jajaka Teknik Informatika
+                        </h3>
+
+
+                        <p>
+
+                            Jurusan Teknik Informatika,
+                            UIN Sunan Gunung Djati Bandung
+                            — 2025
+
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             COURSES
+        ==================================== -->
+
+        <section id="courses">
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    07 — My courses
+                </p>
+
+
+                <h2 class="reveal">
+                    Current Academic Focus.
+                </h2>
+
+
+                <p class="section-intro reveal">
+
+                    Daftar mata kuliah yang tercantum dalam
+                    kontrak kuliah semester 5 dengan total
+                    23 SKS.
+
+                </p>
+
+
+
+                <div class="card table-card reveal">
+
+
+                    <table>
+
+
+                        <caption>
+                            Kontrak Kuliah — Semester 5 
+                        </caption>
+
+
+                        <thead>
+
+                            <tr>
+
+                                <th scope="col">
+                                    No.
+                                </th>
+
+                                <th scope="col">
+                                    Mata Kuliah
+                                </th>
+
+                                <th scope="col">
+                                    Bidang
+                                </th>
+
+                                <th scope="col">
+                                    SKS
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody>
+
+
+                            <tr>
+
+                                <td>
+                                    01
+                                </td>
+
+                                <td>
+                                    Manajemen Basis Data
+                                </td>
+
+                                <td>
+                                    Database
+                                </td>
+
+                                <td>
+                                    3
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    02
+                                </td>
+
+                                <td>
+                                    Jaringan Komputer
+                                </td>
+
+                                <td>
+                                    Computer Network
+                                </td>
+
+                                <td>
+                                    3
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    03
+                                </td>
+
+                                <td>
+                                    Pengembangan Aplikasi Web
+                                </td>
+
+                                <td>
+                                    Web Development
+                                </td>
+
+                                <td>
+                                    3
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    04
+                                </td>
+
+                                <td>
+                                    Interaksi Manusia dan Komputer
+                                </td>
+
+                                <td>
+                                    HCI / UI UX
+                                </td>
+
+                                <td>
+                                    3
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    05
+                                </td>
+
+                                <td>
+                                    Manajemen Proyek Perangkat Lunak
+                                </td>
+
+                                <td>
+                                    Software Project
+                                </td>
+
+                                <td>
+                                    3
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    06
+                                </td>
+
+                                <td>
+                                    Pengembangan Aplikasi Mobile
+                                </td>
+
+                                <td>
+                                    Mobile Development
+                                </td>
+
+                                <td>
+                                    3
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    07
+                                </td>
+
+                                <td>
+                                    ICT dan Islam
+                                </td>
+
+                                <td>
+                                    ICT & Keislaman
+                                </td>
+
+                                <td>
+                                    2
+                                </td>
+
+                            </tr>
+
+
+                            <tr>
+
+                                <td>
+                                    08
+                                </td>
+
+                                <td>
+                                    Intelegensia Buatan
+                                </td>
+
+                                <td>
+                                    Artificial Intelligence
+                                </td>
+
+                                <td>
+                                    3
+                                </td>
+
+                            </tr>
+
+
+                        </tbody>
+
+
+                    </table>
+
+
+                </div>
+
+
+                <p class="total-sks reveal">
+
+                    <strong>
+                        Total beban studi: 23 SKS.
+                    </strong>
+
+
+
+                </p>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- ====================================
+             FEATURED PROJECTS
+        ==================================== -->
+
+        <section id="projects">
+
+            <div class="container">
+
+                <p class="section-label reveal">
+                    08 — Featured projects
+                </p>
+
+                <h2 class="reveal">
+                    Things I've been building.
+                </h2>
+
+                <p class="section-intro reveal">
+                    Beberapa project yang saya kembangkan sebagai bagian dari proses belajar dan eksplorasi teknologi.
+                </p>
+
+                <div class="project-grid">
+
+                    <article class="project-card reveal">
+
+                        <p class="project-kicker">
+                            Academic project · 2026
+                        </p>
+
+                        <h3>RADIT TASK — Academic Task Manager</h3>
+
+                        <p>
+                            Aplikasi web sederhana untuk membantu mengelola tugas kuliah.
+                            Pengguna dapat menambahkan, mengedit, menghapus, mencari,
+                            dan memperbarui status tugas, dengan penyimpanan data di browser.
+                        </p>
+
+                        <div class="project-tags" aria-label="Teknologi yang digunakan">
+                            <span class="project-tag">TypeScript</span>
+                            <span class="project-tag">Vite</span>
+                            <span class="project-tag">HTML</span>
+                            <span class="project-tag">CSS</span>
+                            <span class="project-tag">Git &amp; GitHub</span>
+                        </div>
+
+                        <div class="project-actions">
+                            <a
+                                class="project-link primary"
+                                href="https://task.mrassegaf.my.id/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Live Demo ↗
+                            </a>
+
+                            <a
+                                class="project-link"
+                                href="https://github.com/mrassegaf21/Website-Radit-Task-"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                GitHub Repository ↗
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ====================================
+             CONTACT
+        ==================================== -->
+
+        <section
+            id="contact"
+            class="contact"
+        >
+
+            <div class="container">
+
+
+                <p class="section-label reveal">
+                    09 — Let's connect
+                </p>
+
+
+                <h2 class="reveal">
+                    Keep in touch.
+                </h2>
+
+
+                <p class="section-intro reveal">
+
+                    Temukan saya di beberapa platform berikut.
+
+                </p>
+
+
+
+                <div class="socials reveal">
+
+
+                    <!-- GANTI LINK INI DENGAN AKUN ASLI KAMU -->
+
+                    <a
+                        class="social"
+                        href="https://www.instagram.com/mrassegaf.21?igsi=MXAzYjljNWppYWJ5Yw%3D%3D&utm_source=qr"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Instagram ↗
+                    </a>
+
+
+                    <a
+                        class="social"
+                        href="https://github.com/mrassegaf21"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        GitHub ↗
+                    </a>
+
+
+                    <a
+                        class="social"
+                        href="mailto:mradit80000@gmail.com"
+                    >
+                        Email ↗
+                    </a>
+
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ========================================
+         FOOTER
+    ======================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 M. Radit Assegaf — Built with HTML5.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ========================================
+         JAVASCRIPT
+    ======================================== -->
+
+    <script>
+
+        /*
+         * Animasi elemen ketika masuk
+         * ke dalam viewport.
+         */
+
+        const observer =
+            new IntersectionObserver(
+
+                (entries) => {
+
+                    entries.forEach(
+
+                        (entry) => {
+
+                            if (
+                                entry.isIntersecting
+                            ) {
+
+                                entry.target
+                                    .classList
+                                    .add("show");
+
+                                observer
+                                    .unobserve(
+                                        entry.target
+                                    );
+
+                            }
+
+                        }
+
+                    );
+
+                },
+
+                {
+                    threshold: 0.12
+                }
+
+            );
+
+
+        document
+            .querySelectorAll(".reveal")
+            .forEach(
+
+                (element) => {
+
+                    observer.observe(
+                        element
+                    );
+
+                }
+
+            );
+
+    </script>
+
+
+</body>
+
+</html>
