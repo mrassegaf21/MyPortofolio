@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <!-- sync vercel -->
@@ -659,6 +658,140 @@
             border-color: var(--maroon-light);
         }
 
+
+        /* RAPLAY — INLINE TECHNICAL DETAILS */
+        .project-technical-details {
+            width: 100%;
+            flex-basis: 100%;
+            margin-top: 22px;
+            border-top: 1px solid var(--line);
+        }
+
+        .project-technical-details summary {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 0 4px;
+            color: var(--maroon-light);
+            font-size: 0.9rem;
+            font-weight: 750;
+            cursor: pointer;
+            list-style: none;
+            transition: color 0.2s ease;
+        }
+
+        .project-technical-details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .project-technical-details summary::before {
+            content: "+";
+            font-size: 1.2rem;
+            line-height: 1;
+        }
+
+        .project-technical-details[open] summary::before {
+            content: "−";
+        }
+
+        .project-technical-details summary:hover {
+            color: var(--text);
+        }
+
+        .project-technical-details summary:focus-visible {
+            outline: 2px solid var(--maroon-light);
+            outline-offset: 5px;
+            border-radius: 3px;
+        }
+
+        .technical-content {
+            width: 100%;
+            padding: 24px 0 8px;
+            animation: technicalReveal 0.3s ease both;
+        }
+
+        @keyframes technicalReveal {
+            from { opacity: 0; transform: translateY(-6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .technical-heading {
+            margin-bottom: 25px;
+        }
+
+        .technical-heading h3 {
+            font-size: clamp(1.45rem, 3vw, 2rem);
+            margin: 5px 0 10px;
+        }
+
+        .technical-heading > p:last-child {
+            max-width: 700px;
+        }
+
+        .technical-list {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .technical-item {
+            display: grid;
+            grid-template-columns: 42px minmax(0, 1fr);
+            gap: 15px;
+            padding: 22px 0;
+            border-top: 1px solid var(--line);
+        }
+
+        .technical-number {
+            color: var(--maroon-light);
+            font-size: 0.85rem;
+            font-weight: 800;
+        }
+
+        .technical-item h4 {
+            margin: 0 0 7px;
+            font-size: 1rem;
+        }
+
+        .technical-item p {
+            max-width: 850px;
+            line-height: 1.8;
+        }
+
+        .technical-footer {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 12px;
+            padding-top: 20px;
+            border-top: 1px solid var(--line);
+            color: var(--muted);
+            font-size: 0.82rem;
+        }
+
+        @media (max-width: 600px) {
+            .technical-item {
+                grid-template-columns: 30px minmax(0, 1fr);
+                gap: 10px;
+                padding: 18px 0;
+            }
+
+            .technical-footer {
+                flex-direction: column;
+                gap: 6px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .technical-content {
+                animation: none;
+            }
+
+            .project-technical-details summary {
+                transition: none;
+            }
+        }
+
         /* CONTACT */
         .contact {
             text-align: center;
@@ -1275,13 +1408,77 @@
                         GitHub Repository ↗
                     </a>
                 </div>
-            </article>
 
-        </div>
+                <details class="project-technical-details">
+                    <summary>Technical Details <span aria-hidden="true">↓</span></summary>
+
+                    <div class="technical-content">
+                        <div class="technical-heading">
+                            <p class="project-kicker">PROJECT DOCUMENTATION · 2026</p>
+                            <h3>Behind the Application.</h3>
+                            <p>Ringkasan implementasi teknis dan teknologi yang digunakan dalam pengembangan RaPlay.</p>
+                        </div>
+
+                        <div class="technical-list">
+                            <div class="technical-item">
+                                <span class="technical-number">01</span>
+                                <div>
+                                    <h4>Routing &amp; Navigation</h4>
+                                    <p>React Router digunakan untuk mengatur navigasi antarhalaman, termasuk katalog, detail produk, koleksi, dan informasi aplikasi tanpa memuat ulang seluruh halaman.</p>
+                                </div>
+                            </div>
+
+                            <div class="technical-item">
+                                <span class="technical-number">02</span>
+                                <div>
+                                    <h4>State Management</h4>
+                                    <p>Context API digunakan untuk membagikan dan mengelola state katalog agar data serta perubahan antarkomponen tetap terkoordinasi.</p>
+                                </div>
+                            </div>
+
+                            <div class="technical-item">
+                                <span class="technical-number">03</span>
+                                <div>
+                                    <h4>API Integration</h4>
+                                    <p>DummyJSON API menjadi sumber data produk. Data diambil melalui HTTP request untuk menampilkan katalog dan informasi detail produk.</p>
+                                </div>
+                            </div>
+
+                            <div class="technical-item">
+                                <span class="technical-number">04</span>
+                                <div>
+                                    <h4>Custom Hooks</h4>
+                                    <p>useProducts digunakan untuk menangani kebutuhan pengambilan data produk, sedangkan useDebounce mengatur jeda pencarian agar permintaan API lebih efisien.</p>
+                                </div>
+                            </div>
+
+                            <div class="technical-item">
+                                <span class="technical-number">05</span>
+                                <div>
+                                    <h4>Folder Structure</h4>
+                                    <p>Struktur project dipisahkan berdasarkan fungsinya, yaitu components untuk elemen antarmuka, context untuk state, hooks untuk logika reusable, pages untuk halaman, dan services untuk komunikasi API.</p>
+                                </div>
+                            </div>
+
+                            <div class="technical-item">
+                                <span class="technical-number">06</span>
+                                <div>
+                                    <h4>Interactive Features</h4>
+                                    <p>Aplikasi dilengkapi pencarian, filter, sorting, pagination, koleksi produk, catatan pribadi, serta penyimpanan lokal menggunakan localStorage.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="technical-footer">
+                            <span>React · Vite · GSAP · DummyJSON</span>
+                            <span>RaPlay © 2026</span>
+                        </div>
+                    </div>
+                </details>
+            </article>
 </div>
 </section>
 
-   
 <!-- DOCUMENTATION: LEARNING & TECHNOLOGY -->
 <section id="documentation">
     <div class="container">
